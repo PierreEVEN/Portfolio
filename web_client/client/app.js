@@ -5,6 +5,5 @@ import {Toolbar} from "./toolbar/toolbar";
 
 require('./app.scss');
 
-const data = JSON.parse(document.body.dataset['app_config']);
-Router.goto(data.path || "/")
+Router.goto(window.location.pathname)
 new Toolbar(document.getElementById('toolbar-container'))
